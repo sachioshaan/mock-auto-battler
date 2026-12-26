@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mock Auto Battler</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Mock Auto Battler</h1>
+  <div id="stats"></div>
+</header>
+<main>
+  <section id="left">
+    <div id="banner"></div>
+    <div id="board-wrap"><div id="board"></div></div>
+    <div id="bench-label">Bench (click a unit, then click a destination)</div>
+    <div id="bench"></div>
+    <div id="controls">
+      <button id="btn-start" class="primary">Start Battle</button>
+      <button id="btn-sell">Sell selected</button>
+      <button id="btn-speed">Speed: 1x</button>
+      <span id="msg"></span>
+    </div>
+  </section>
+  <aside id="right">
+    <div class="panel">
+      <div class="panel-head">
+        <b>Shop</b>
+        <span>
+          <button id="btn-reroll">Reroll (2g)</button>
+          <button id="btn-xp">Buy XP (4g)</button>
+        </span>
+      </div>
+      <div id="shop"></div>
+    </div>
+    <div class="panel"><b>Synergies</b><div id="synergies"></div></div>
+    <div class="panel"><b>Selected</b><div id="info">Click a unit to inspect it.</div></div>
+  </aside>
+</main>
+<div id="overlay" class="hidden"><div id="overlay-box"></div></div>
+<script src="js/data.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/game.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
